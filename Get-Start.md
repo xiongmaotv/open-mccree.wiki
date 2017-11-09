@@ -26,7 +26,7 @@ server {
         #access_log  logs/host.access.log  main;
         add_header 'Access-Control-Expose-Headers' 'Location';
 
-        root D:\Projects\mccree\packages\panda-mccree-live;
+        root [local path to mccree]\panda-mccree-live;
 
         location / {
             index index.html;
