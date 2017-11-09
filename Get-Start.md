@@ -1,5 +1,3 @@
-# Mccree Dev document
-
 ## Get Start
 
 - clone the project
