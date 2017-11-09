@@ -33,5 +33,5 @@ server {
         }
 }
 ```
-
 Then visit mccree.panda.tv/demo
+> To use panda video resource, you have to config server_name as *.panda.tv, otherwise, you can use localhost or something else.
